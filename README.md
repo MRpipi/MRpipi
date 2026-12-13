@@ -23,6 +23,7 @@
 - **多模态智能体**：让模型不止生成内容，也能感知、规划并完成任务。
 - **pixelfx**：244 个用代码画出来的像素游戏特效，零依赖、可换色、可导出精灵图到 Godot / Unity，还带 Claude Code skill 让 AI 做新特效。
 - **OneLine Universe**：输入一句话，哈希成一片只属于这句话的星图。
+- **Awesome Muse Prompts**：77 条精选 AI 视频与图片提示词，怀旧、男友POV、自拍Vlog、时尚特写、变装转场，每张封面都是一条能复刻的配方。
 
 ## 技术栈
 
@@ -44,6 +45,7 @@
 - [MRpipi/MRpipi.github.io](https://github.com/MRpipi/MRpipi.github.io) —— 个人网站。
 - [MRpipi/pixelfx](https://github.com/MRpipi/pixelfx) —— 🎮 代码生成的像素特效库（策展版）：244 个特效、21 个分类，火焰/爆炸/魔法/天气，网页游戏直用或导出精灵图到 Godot / Unity，附 Claude Code skill。Fork 自 patch-gg/pixelfx（MIT）。
 - [MRpipi/oneline-universe](https://github.com/MRpipi/oneline-universe) —— 🌌 一句话宇宙：输入一句话，生成一片只属于这句话的星图。FNV-1a + Mulberry32，纯前端零依赖单文件。[在线玩](https://mrpipi.github.io/oneline-universe/)
+- [MRpipi/awesome-muse-prompts](https://github.com/MRpipi/awesome-muse-prompts) —— 🎬 精选 AI 视频与图片提示词库（策展版）：77 条提示词、7 个专题，怀旧/男友POV/自拍Vlog/时尚特写/变装转场，附提示词解剖与场景速查。Fork 自 museaigen/awesome-muse-prompts（MIT）。
 - [MRpipi/my-nft-site](https://github.com/MRpipi/my-nft-site) —— NFT 相关站点实验。
 
 ## 联系方式
