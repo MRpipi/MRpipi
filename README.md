@@ -21,6 +21,8 @@
 - **小红书 Dawn Voyage**：内容与视觉表达的另一个实验场。
 - **X / Twitter**：记录市场观察、技术碎片和生活瞬间。
 - **多模态智能体**：让模型不止生成内容，也能感知、规划并完成任务。
+- **pixelfx**：244 个用代码画出来的像素游戏特效，零依赖、可换色、可导出精灵图到 Godot / Unity，还带 Claude Code skill 让 AI 做新特效。
+- **OneLine Universe**：输入一句话，哈希成一片只属于这句话的星图。
 
 ## 技术栈
 
@@ -29,6 +31,8 @@
 ![ComfyUI](https://img.shields.io/badge/ComfyUI-000000?style=flat-square&logo=comfyui&logoColor=white)
 ![AI Agents](https://img.shields.io/badge/AI%20Agents-6D28D9?style=flat-square)
 ![Automation](https://img.shields.io/badge/Automation-0F766E?style=flat-square)
+![Creative Coding](https://img.shields.io/badge/Creative%20Coding-FF3DD6?style=flat-square)
+![Pixel Art](https://img.shields.io/badge/Pixel%20Art-00B8D9?style=flat-square)
 
 - **语言**：Python、TypeScript
 - **AI / 生成**：ComfyUI、PuLID、图像生成与身份定制、多模态理解
@@ -38,6 +42,8 @@
 
 - [MRpipi/PuLID](https://github.com/MRpipi/PuLID) —— PuLID 的复刻：Pure and Lightning ID Customization via Contrastive Alignment（NeurIPS 2024 官方代码方向）。
 - [MRpipi/MRpipi.github.io](https://github.com/MRpipi/MRpipi.github.io) —— 个人网站。
+- [MRpipi/pixelfx](https://github.com/MRpipi/pixelfx) —— 🎮 代码生成的像素特效库（策展版）：244 个特效、21 个分类，火焰/爆炸/魔法/天气，网页游戏直用或导出精灵图到 Godot / Unity，附 Claude Code skill。Fork 自 patch-gg/pixelfx（MIT）。
+- [MRpipi/oneline-universe](https://github.com/MRpipi/oneline-universe) —— 🌌 一句话宇宙：输入一句话，生成一片只属于这句话的星图。FNV-1a + Mulberry32，纯前端零依赖单文件。[在线玩](https://mrpipi.github.io/oneline-universe/)
 - [MRpipi/my-nft-site](https://github.com/MRpipi/my-nft-site) —— NFT 相关站点实验。
 
 ## 联系方式
