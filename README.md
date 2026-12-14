@@ -6,6 +6,12 @@
 
 欢迎来到我的 GitHub。我喜欢在代码、图像和真实世界之间来回切换：一边折腾多模态 AI 与智能体，一边关注加密市场、赛车美学和球场上的节奏。
 
+## 最新动态
+
+- 🎬 **2026-12-14** [awesome-muse-prompts](https://github.com/MRpipi/awesome-muse-prompts) 策展版上线：77 条 AI 视频/图片提示词，实测数据更新中
+- 🎮 **2026-12-14** [pixelfx](https://github.com/MRpipi/pixelfx) 中文策展版上线，在线画廊 [mrpipi.github.io/pixelfx](https://mrpipi.github.io/pixelfx/)
+- 🌌 **2026-12-14** 原创项目 [OneLine Universe](https://github.com/MRpipi/oneline-universe)：一句话生成一片星图
+
 ## 关于我
 
 - 🪙 **Crypto**：长期关注加密市场与链上生态，喜欢观察周期、叙事和真实需求。
