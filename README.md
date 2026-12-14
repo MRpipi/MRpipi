@@ -8,6 +8,7 @@
 
 ## 最新动态
 
+- 🌅 **2026-12-14** 原创项目 [黎光工坊 Dawn Atelier](https://github.com/MRpipi/dawn-atelier) 上线：五层点选调出 AI 视觉提示词，附专属黎光色卡，[在线玩](https://mrpipi.github.io/dawn-atelier/)
 - 🎬 **2026-12-14** [awesome-muse-prompts](https://github.com/MRpipi/awesome-muse-prompts) 策展版上线：77 条 AI 视频/图片提示词，实测数据更新中
 - 🎮 **2026-12-14** [pixelfx](https://github.com/MRpipi/pixelfx) 中文策展版上线，在线画廊 [mrpipi.github.io/pixelfx](https://mrpipi.github.io/pixelfx/)
 - 🌌 **2026-12-14** 原创项目 [OneLine Universe](https://github.com/MRpipi/oneline-universe)：一句话生成一片星图
@@ -29,6 +30,7 @@
 - **多模态智能体**：让模型不止生成内容，也能感知、规划并完成任务。
 - **pixelfx**：244 个用代码画出来的像素游戏特效，零依赖、可换色、可导出精灵图到 Godot / Unity，还带 Claude Code skill 让 AI 做新特效。
 - **OneLine Universe**：输入一句话，哈希成一片只属于这句话的星图。
+- **黎光工坊 Dawn Atelier**：场景 / 穿搭 / 光线 / 镜头 / 氛围五层点选，实时生成中英双语提示词与种子黎光色卡。
 - **Awesome Muse Prompts**：77 条精选 AI 视频与图片提示词，怀旧、男友POV、自拍Vlog、时尚特写、变装转场，每张封面都是一条能复刻的配方。
 
 ## 技术栈
@@ -52,6 +54,7 @@
 - [MRpipi/pixelfx](https://github.com/MRpipi/pixelfx) —— 🎮 代码生成的像素特效库（策展版）：244 个特效、21 个分类，火焰/爆炸/魔法/天气，网页游戏直用或导出精灵图到 Godot / Unity，附 Claude Code skill。Fork 自 patch-gg/pixelfx（MIT）。
 - [MRpipi/oneline-universe](https://github.com/MRpipi/oneline-universe) —— 🌌 一句话宇宙：输入一句话，生成一片只属于这句话的星图。FNV-1a + Mulberry32，纯前端零依赖单文件。[在线玩](https://mrpipi.github.io/oneline-universe/)
 - [MRpipi/awesome-muse-prompts](https://github.com/MRpipi/awesome-muse-prompts) —— 🎬 精选 AI 视频与图片提示词库（策展版）：77 条提示词、7 个专题，怀旧/男友POV/自拍Vlog/时尚特写/变装转场，附提示词解剖与场景速查。Fork 自 museaigen/awesome-muse-prompts（MIT）。
+- [MRpipi/dawn-atelier](https://github.com/MRpipi/dawn-atelier) —— 🌅 黎光工坊：AI 视觉提示词调色台。7,776 种组合，低饱和、真实活人感写进每条提示词，可下载黎光色卡 PNG。纯前端零依赖。[在线玩](https://mrpipi.github.io/dawn-atelier/)
 - [MRpipi/my-nft-site](https://github.com/MRpipi/my-nft-site) —— NFT 相关站点实验。
 
 ## 联系方式
